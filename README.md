@@ -87,4 +87,4 @@ Then ask the assistant: *"Which of these two listings is safe to buy?"*
 
 ## Team
 
-Team Syntax: Austine Okoye, Eugene Bruno, + team (add names)
+Team Syntax: Austine Okoye, Eugene Bruno, Jide-Owoeye Korewa, Udemeh Benedict & Folami Opemipo
